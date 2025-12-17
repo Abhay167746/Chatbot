@@ -1,0 +1,52 @@
+{
+  "name": "College of Technology, GBPUAT",
+  "shortName": "College of Technology",
+  "established": "1966",
+  "address": "Govind Ballabh Pant University of Agriculture & Technology, Pantnagar, Uttarakhand",
+  "location": "Pantnagar, Uttarakhand",
+  "about": "The College of Technology came into existence in this prestigious university in 1966. It offers undergraduate, postgraduate and doctoral programs and has well-qualified faculty and modern infrastructure.",
+  "vision": "To become a nationally recognized leader in Technical Education, Research and Extension.",
+  "mission": [
+    "Produce engineers with strong foundation and adaptive skills.",
+    "Conduct nationally recognized technical research.",
+    "Develop appropriate technologies for rural upliftment.",
+    "Provide diverse curricula to instill creativity and problem-solving skills."
+  ],
+  "logo_url": "https://www.gbpuat.ac.in/colleges/COT/ (use logo image URL from page)",
+  "banner_url": "https://www.gbpuat.ac.in/colleges/COT/ (use campus/banner image URL from page)",
+  "contact": {
+    "dean": "Dr. S.S. Gupta",
+    "officePhone": "+91-5944-233338",
+    "officeEmail": "deanctoffice@gmail.com",
+    "tpo": "Prof. B.K. Singh (Officer In-charge, Training & Placement Cell)"
+  },
+  "courses": [
+    "B.Tech",
+    "M.Tech",
+    "Ph.D.",
+    "MCA"
+  ],
+  "departments": [
+    "Agricultural Engineering",
+    "Civil Engineering",
+    "Computer Engineering",
+    "Electrical Engineering",
+    "Electronics & Communication Engineering",
+    "Industrial & Production Engineering",
+    "Information Technology",
+    "Mechanical Engineering"
+  ],
+  "placement": {
+    "reports": [
+      "Placement Summary 2019 (link from site)",
+      "Placement Summary 2018 (link from site)",
+      "Placement Summary 2017 (link from site)"
+    ],
+    "tpo": "Prof. B.K. Singh"
+  },
+  "links": {
+    "officialSite": "https://www.gbpuat.ac.in/colleges/COT/index.html",
+    "alumni": "http://ptaa-gbpuat.com (Pantnagar Technology Alumni Association link on page)"
+  },
+  "lastUpdated": "2025-12-10"
+}
